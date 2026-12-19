@@ -75,7 +75,7 @@ export const books = [
     publisher: "メディアワークス文庫",
     price: 680,
     rating: 5,
-    tags: ["感動", "青春", "恋愛", "個性派", "愛", "清純", "静寂", "哀愁", "切ない"],
+    tags: ["感動", "青春", "恋愛", "個性派", "愛", "清純", "静寂", "哀愁", "切ない", "技巧"],
     accent: "#8192A4",
     coverImage: "/covers/kimigasineba.jpg",
     summary:
@@ -91,7 +91,7 @@ export const books = [
     publisher: "メディアワークス文庫",
     price: 700,
     rating: 5,
-    tags: ["感動", "青春", "恋愛", "個性派", "愛", "究極", "狂気", "抽象的", "謎"],
+    tags: ["感動", "青春", "恋愛", "個性派", "愛", "究極", "狂気", "抽象的", "謎", "技巧"],
     accent: "#BB93A3",
     coverImage: "/covers/koiniitaruyamai.jpg",
     summary:
@@ -155,7 +155,7 @@ export const books = [
     publisher: "ガガガ文庫",
     price: 780,
     rating: 5,
-    tags: ["時と四季シリーズ", "春", "青春", "純粋", "SF", "心温まる", "感動", "清純", "幼馴染", "夢", "謎", "解き明かし", "過去と未来", "率直"],
+    tags: ["時と四季シリーズ", "春", "青春", "純粋", "SF", "心温まる", "感動", "清純", "幼馴染", "夢", "謎", "解き明かし", "過去と未来", "憧憬的", "繊細", "哀愁"],
     accent: "#1277BF",
     coverImage: "/covers/kinounoharu.jpg",
     summary:
@@ -171,7 +171,7 @@ export const books = [
     publisher: "ガガガ文庫",
     price: 760,
     rating: 5,
-    tags: ["時と四季シリーズ", "夏", "青春", "純粋", "SF", "不思議", "感動", "清純", "時を越えた愛", "夢", "謎"],
+    tags: ["時と四季シリーズ", "夏", "青春", "純粋", "SF", "不思議", "感動", "清純", "時を越えた愛", "夢", "謎", "繊細"],
     accent: "#1277BF",
     coverImage: "/covers/natuton.jpg",
     summary:
@@ -187,7 +187,7 @@ export const books = [
     publisher: "ガガガ文庫",
     price: 810,
     rating: 5,
-    tags: ["時と四季シリーズ", "冬", "青春", "純粋", "SF", "不思議", "感動", "清純", "時を越えた愛", "夢", "謎", "切ない", "哀愁", "憧憬的", "幻想的", "繊細"],
+    tags: ["時と四季シリーズ", "冬", "青春", "純粋", "SF", "不思議", "感動", "清純", "時を越えた愛", "夢", "謎", "切ない", "哀愁", "憧憬的", "幻想的", "繊細", "技巧"],
     accent: "#D88D88",
     coverImage: "/covers/owaranaihuyu.jpg",
     summary:
